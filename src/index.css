@@ -1,0 +1,19 @@
+@font-face {
+  font-family: "MehdiEkushey";
+  src: url("./assets/font/MehdiEkhushey/Li_Mehdi_Ekushey_Unicode.ttf");
+}
+
+@font-face {
+  font-family: "chayanaTeesta";
+  src: url("./assets/font/chayanaTeesta/Li_Chayana_Teesta_Unicode.ttf");
+}
+
+.flex {
+  display: flex;
+}
+.align-center {
+  align-items: center;
+}
+.justify-center {
+  justify-content: center;
+}

@@ -1,0 +1,12 @@
+.invitation-card-section {
+  padding: 0;
+  background-image: linear-gradient(to bottom, #f1ce8e, #f7b02d);
+  min-height: auto;
+}
+.invitation-card-section img {
+  width: 100%;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+  box-shadow: 0 2px 8px 4px rgba(0, 0, 0, 0.2);
+}

@@ -1,0 +1,58 @@
+.loader-container {
+  width: 100vw;
+  min-height: 100vh;
+  height: 100%;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 999;
+  justify-content: center;
+  background: radial-gradient(circle at center, #e3e3e3 0%, #d7d7d7 100%);
+}
+.loader {
+  display: flex;
+  gap: 10px;
+}
+
+.dot {
+  width: 20px;
+  height: 20px;
+  background-color: #dc143c; /* Crimson */
+  border-radius: 50%;
+  animation: bounce 1.2s infinite ease-in-out;
+}
+
+.dot:nth-child(2) {
+  background-color: royalblue; /* Amber */
+  animation-delay: 0.2s; /* Stagger the animation */
+}
+
+.dot:nth-child(3) {
+  background-color: #ffb700; /* Amber */
+  animation-delay: 0.4s; /* Stagger the animation */
+}
+
+.dot:nth-child(4) {
+  background-color: green; /* Amber */
+  animation-delay: 0.6s; /* Stagger the animation */
+}
+
+.dot:nth-child(5) {
+  background-color: #dc143c; /* Crimson */
+  animation-delay: 0.8s; /* Stagger the animation */
+}
+
+/* Define the bounce animation */
+@keyframes bounce {
+  0%,
+  80%,
+  100% {
+    transform: translateY(0);
+  }
+  40% {
+    transform: translateY(-25px); /* How high the dots bounce */
+  }
+}

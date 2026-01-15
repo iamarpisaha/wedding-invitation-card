@@ -1,0 +1,120 @@
+.location-section {
+  position: relative;
+  min-height: auto;
+  background-image: linear-gradient(180deg, #f1ce8e 0%, #fff9e5 100%);
+}
+.location-section .section-header {
+  margin-bottom: 2rem;
+}
+.location-section .section-title {
+  font-family: "MehdiEkushey", "chayanaTeesta", serif;
+  font-weight: 500;
+  letter-spacing: 1px;
+  color: #cf0606;
+}
+
+.location-section .section-icon {
+  position: absolute;
+  left: 16px;
+  top: 8px;
+  color: #cf0606;
+}
+
+.location-section .map-card {
+  text-align: center;
+}
+.location-section .map-card > div {
+  width: 100%;
+  height: 100%;
+  margin: 0 auto;
+  border-radius: 16px;
+  /* padding: 4px; */
+  overflow: hidden;
+  box-shadow: 0 0px 40px rgba(0, 0, 0, 0.1), inset 0 0 0 3px #ffb700;
+}
+
+.map-card .map-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 1rem 2rem;
+  background: linear-gradient(135deg, #dc143c, #ffb700);
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  transition: all 0.3s;
+  margin-top: 1rem;
+  font-weight: 400;
+  font-family: "MehdiEkushey", sans-serif;
+}
+
+.map-card .map-button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+}
+
+.location-section .contact-card {
+  background: white;
+  padding: 2rem;
+  margin-top: 2rem;
+  border-radius: 16px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1), inset 0 0 0 3px #ffb700;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+/* .location-section .contact-card::before {
+  content: "";
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: radial-gradient(
+    circle,
+    rgba(255, 215, 0, 0.05) 0%,
+    transparent 70%
+  );
+  animation: shimmer 10s ease-in-out infinite;
+} */
+
+.location-section .contact-card h2 {
+  color: #dc143c;
+  margin-bottom: 1rem;
+  text-decoration: dashed underline;
+}
+
+.contact-card .contact-list > div {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  font-size: 1.2rem;
+}
+.contact-card .contact-list > div > p {
+  font-size: 1.5rem;
+}
+.contact-card .feather-icon {
+  color: #ffb700;
+}
+.contact-card .contact-item {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  color: #dc143c;
+  letter-spacing: -1px;
+  margin-top: 1rem;
+}
+
+@keyframes shimmer {
+  0%,
+  100% {
+    transform: translate(0, 0);
+  }
+  50% {
+    transform: translate(-30%, -30%);
+  }
+}
